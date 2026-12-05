@@ -1,0 +1,6 @@
+{
+  "name": "inert-fixture",
+  "scripts": {
+    "postinstall": "node setup.js"
+  }
+}
