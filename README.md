@@ -2,6 +2,8 @@
 
 # trading-repo-safety-scanner
 
+[![tests](https://github.com/lovgolf/trading-repo-safety-scanner/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/trading-repo-safety-scanner/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 "Free sniper bot, just paste your private key" is one of the most common ways people lose a wallet. This tool reads a
 trading bot's source code **without running it** and lists the patterns seen in key-stealing repos, worst first:
 
